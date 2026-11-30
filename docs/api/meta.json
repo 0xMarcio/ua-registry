@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T00:18:25.453Z",
-  "build_sha": "ac0f90a805cbfc19d9732aeef4abbf6a4f31dd78",
+  "generated_at": "2026-11-30T09:52:54.039Z",
+  "build_sha": "ddd08cc3413e2e1779422fce4d20f5fbda38e348",
   "generator_version": "1.0.0",
   "source_strategy": {
     "primary": "Official vendor version feeds plus browser-specific UA construction rules from vendor documentation and source.",
@@ -52,7 +52,7 @@
         "full_version": "158.0.4370.45",
         "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/158",
         "releases": {
-          "android": "158.0.4370.33",
+          "android": "158.0.4370.45",
           "linux": "158.0.4370.45",
           "macos": "158.0.4370.45",
           "windows": "158.0.4370.45"
