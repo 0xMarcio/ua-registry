@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T21:56:51.568Z",
+  "generated_at": "2026-12-08T20:28:32.623Z",
   "label": "Chrome on Android",
   "browser": "chrome",
   "platform": "android",
   "device_class": "mobile",
   "track": "current",
-  "version": "158",
-  "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+  "version": "159",
+  "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36"
 }

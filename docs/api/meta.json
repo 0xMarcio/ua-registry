@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T21:56:51.568Z",
-  "build_sha": "3c061c97f377756040aad80431fee8ff9a4776d4",
+  "generated_at": "2026-12-08T20:28:32.623Z",
+  "build_sha": "bbd20a4c421c1631d5d42d00214001a212a78a8e",
   "generator_version": "1.0.0",
   "source_strategy": {
     "primary": "Official vendor version feeds plus browser-specific UA construction rules from vendor documentation and source.",
@@ -10,7 +10,7 @@
     "chrome": {
       "last_known_good": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
       "milestones": "https://googlechromelabs.github.io/chrome-for-testing/latest-versions-per-milestone.json",
-      "source_timestamp": "2026-12-07T21:11:45.601Z",
+      "source_timestamp": "2026-12-08T20:15:00.580Z",
       "ua_reduction": "https://www.chromium.org/updates/ua-reduction/"
     },
     "edge": {
@@ -20,7 +20,7 @@
     },
     "firefox": {
       "android_latest_updates": "https://developer.android.com/latest-updates/",
-      "last_release_date": "2026-12-04",
+      "last_release_date": "2026-12-08",
       "reference": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent/Firefox",
       "releases": "https://product-details.mozilla.org/1.0/firefox.json",
       "versions": "https://product-details.mozilla.org/1.0/firefox_versions.json"
@@ -36,9 +36,9 @@
   "resolved_versions": {
     "chrome": {
       "current": {
-        "full_version": "158.0.8127.107",
-        "milestone": "158",
-        "version": "158"
+        "full_version": "159.0.8154.59",
+        "milestone": "159",
+        "version": "159"
       }
     },
     "safari": {
@@ -62,8 +62,8 @@
     },
     "firefox": {
       "current": {
-        "full_version": "161.0.1",
-        "version": "161.0"
+        "full_version": "162.0",
+        "version": "162.0"
       }
     }
   },

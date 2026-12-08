@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T21:56:51.568Z",
+  "generated_at": "2026-12-08T20:28:32.623Z",
   "label": "Firefox on Ubuntu",
   "browser": "firefox",
   "platform": "ubuntu",
   "device_class": "desktop",
   "track": "current",
-  "version": "161.0",
-  "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+  "version": "162.0",
+  "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 }
