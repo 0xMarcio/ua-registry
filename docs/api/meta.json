@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T09:39:34.368Z",
-  "build_sha": "426d9ffe6e9c3b0ea84ca5f72fd12edfd6793bd3",
+  "generated_at": "2026-12-11T03:29:38.484Z",
+  "build_sha": "279c62673e0f1d34d31f651a1a34864e053cd2f3",
   "generator_version": "1.0.0",
   "source_strategy": {
     "primary": "Official vendor version feeds plus browser-specific UA construction rules from vendor documentation and source.",
@@ -10,7 +10,7 @@
     "chrome": {
       "last_known_good": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
       "milestones": "https://googlechromelabs.github.io/chrome-for-testing/latest-versions-per-milestone.json",
-      "source_timestamp": "2026-12-09T22:13:24.484Z",
+      "source_timestamp": "2026-12-10T21:15:48.271Z",
       "ua_reduction": "https://www.chromium.org/updates/ua-reduction/"
     },
     "edge": {
@@ -36,9 +36,9 @@
   "resolved_versions": {
     "chrome": {
       "current": {
-        "full_version": "160.0.8195.19",
-        "milestone": "160",
-        "version": "160"
+        "full_version": "159.0.8154.59",
+        "milestone": "159",
+        "version": "159"
       }
     },
     "safari": {
@@ -49,15 +49,15 @@
     },
     "edge": {
       "current": {
-        "full_version": "158.0.4370.61",
-        "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/158",
+        "full_version": "159.0.4402.55",
+        "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/159",
         "releases": {
-          "android": "158.0.4370.61",
-          "linux": "158.0.4370.61",
-          "macos": "158.0.4370.61",
-          "windows": "158.0.4370.61"
+          "android": null,
+          "linux": "159.0.4402.55",
+          "macos": "159.0.4402.55",
+          "windows": "159.0.4402.55"
         },
-        "version": "158"
+        "version": "159"
       }
     },
     "firefox": {
