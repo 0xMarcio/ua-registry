@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:10:10.897Z",
-  "build_sha": "98567d49bf499a98b0c71d67f6b4fd29f38f956d",
+  "generated_at": "2026-12-16T01:13:12.613Z",
+  "build_sha": "d0bfdd84c8fe5403a19c4f04fd928ec0e2760432",
   "generator_version": "1.0.0",
   "source_strategy": {
     "primary": "Official vendor version feeds plus browser-specific UA construction rules from vendor documentation and source.",
@@ -10,7 +10,7 @@
     "chrome": {
       "last_known_good": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
       "milestones": "https://googlechromelabs.github.io/chrome-for-testing/latest-versions-per-milestone.json",
-      "source_timestamp": "2026-12-14T21:13:44.284Z",
+      "source_timestamp": "2026-12-15T22:13:32.879Z",
       "ua_reduction": "https://www.chromium.org/updates/ua-reduction/"
     },
     "edge": {
@@ -36,7 +36,7 @@
   "resolved_versions": {
     "chrome": {
       "current": {
-        "full_version": "159.0.8154.59",
+        "full_version": "159.0.8154.107",
         "milestone": "159",
         "version": "159"
       }
@@ -62,7 +62,7 @@
     },
     "firefox": {
       "current": {
-        "full_version": "162.0",
+        "full_version": "162.0.1",
         "version": "162.0"
       }
     }
