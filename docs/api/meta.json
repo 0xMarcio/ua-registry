@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:14:38.553Z",
-  "build_sha": "1a17ff25776e56985ea698a2287abe460ec6015c",
+  "generated_at": "2026-12-18T00:40:49.007Z",
+  "build_sha": "c552ac4bab64d8b11efd3ce191f72d4274f98b02",
   "generator_version": "1.0.0",
   "source_strategy": {
     "primary": "Official vendor version feeds plus browser-specific UA construction rules from vendor documentation and source.",
@@ -10,7 +10,7 @@
     "chrome": {
       "last_known_good": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
       "milestones": "https://googlechromelabs.github.io/chrome-for-testing/latest-versions-per-milestone.json",
-      "source_timestamp": "2026-12-17T20:11:19.477Z",
+      "source_timestamp": "2026-12-17T22:09:23.100Z",
       "ua_reduction": "https://www.chromium.org/updates/ua-reduction/"
     },
     "edge": {
@@ -53,7 +53,7 @@
         "release_notes": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/159",
         "releases": {
           "android": null,
-          "linux": "159.0.4402.55",
+          "linux": "159.0.4402.70",
           "macos": "159.0.4402.55",
           "windows": "159.0.4402.55"
         },
