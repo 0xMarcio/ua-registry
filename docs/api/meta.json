@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:20:41.679Z",
-  "build_sha": "f9ccb90804c637ec77237bd3f71b8b31262c0e4f",
+  "generated_at": "2026-12-20T22:24:44.710Z",
+  "build_sha": "29c77bfb51fbf6cef514b6ca0118b4b090f1f5c5",
   "generator_version": "1.0.0",
   "source_strategy": {
     "primary": "Official vendor version feeds plus browser-specific UA construction rules from vendor documentation and source.",
@@ -10,7 +10,7 @@
     "chrome": {
       "last_known_good": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
       "milestones": "https://googlechromelabs.github.io/chrome-for-testing/latest-versions-per-milestone.json",
-      "source_timestamp": "2026-12-20T10:09:38.778Z",
+      "source_timestamp": "2026-12-20T21:11:23.575Z",
       "ua_reduction": "https://www.chromium.org/updates/ua-reduction/"
     },
     "edge": {
