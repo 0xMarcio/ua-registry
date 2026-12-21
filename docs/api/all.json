@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:24:44.710Z",
+  "generated_at": "2026-12-21T18:58:42.770Z",
   "browser": "all",
   "device_class": "all",
   "count": 16,
@@ -74,7 +74,7 @@
       "device_class": "desktop",
       "track": "current",
       "version": "159",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.4402.72"
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.4402.78"
     },
     {
       "label": "Microsoft Edge on macOS",
@@ -101,7 +101,7 @@
       "device_class": "mobile",
       "track": "current",
       "version": "159",
-      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36 EdgA/159.0.4402.72"
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36 EdgA/159.0.4402.78"
     },
     {
       "label": "Firefox on Windows",
